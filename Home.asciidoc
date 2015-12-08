@@ -1,11 +1,9 @@
-|---------------------------------------------------------|
-|---------------------------------------------------------|
-|           (Deep) Sparse Denoising Autoencoder           |
-|               Programming by HaiLong LIU                |
-|            Email: liu@em.ci.ritsumei.ac.jp              |
-|                  Update: 2015.12.10                     |
-|         https://sites.google.com/site/lhl881210/        |
-|---------------------------------------------------------|
+(Deep) Sparse Denoising Autoencoder
+Programming by HaiLong LIU 
+Email: liu@em.ci.ritsumei.ac.jp
+Update: 2015.12.10
+https://sites.google.com/site/lhl881210/
+
 
 I waive copyright for this program and open the source code.
 But this source is prohibited for commercial purposes.
