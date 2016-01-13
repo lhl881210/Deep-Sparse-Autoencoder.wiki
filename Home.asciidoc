@@ -8,19 +8,14 @@ Update: 2015.12.10
 
 https://sites.google.com/site/lhl881210/
 
-I waive copyright for this program and open the source code.
+This source is licensed by CC BY-NC-SA.
 
-But this source is prohibited for commercial purposes.
+I hope this source code can support your research, and welcome to modify the code to find a bug and enhance the computing speed.
 
-I hope this source code can support your research, 
-
-and welcome to modify the code to find a bug and enhance the computing speed.
-
-If this code is used for your research, 
-
-please make a footnote to the clone address of source code in your paper.
+If this code is used for your research, please make a footnote to the clone address of source code in your paper.
 
 Thanks.
 
-Hailong LIU
-2015.12.10
+Hailong LIU 2015.12.10
+
+Code migrating for Linux by Ryo Nakashima.
